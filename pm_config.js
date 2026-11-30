@@ -148,6 +148,8 @@ window.PM_CONFIG = {
     'adiazch':    '3b56cc0059218c744b1033697b498288673073094636679b47b9b39329230672',
     // Dan Hebel Silva · Químico Farmacéutico, Farmacia Área Hospitalizados (03-11-2026)
     'dhebel':     '35accc520756671b3756d8f13b9aa47e47738d3916e23d4ffbe83378c796ff42',
+    // Catalina Pacheco · Ing. Biomédica (30-11-2026): clave inicial = primeros 4 dígitos del RUT
+    'cpacheco':   '2a890fef69037aa9141ef042f0122df6c05ecc2da7944654483639b86610cf62',
     // María Elena Sepúlveda · Subdirectora SDADT y Coordinadora Técnica de Puesta en Marcha
     // (27-10-2026). Clave inicial: primeros 4 dígitos del RUT.
     'msepulveda': '10a0b7229c8dfee90e0e92c4a0f6b0c8e3641d70c3af00d431ce854196bf0b27',
