@@ -16,7 +16,7 @@
 // Equipo de Puesta en Marcha (04-11-2026): ve las plataformas de gestión interna. Sin Gabriella
 // Brignardello (dejó la coordinación en oct-2026). Para sumar o quitar a alguien, editar sólo esta lista.
 var PM_EQUIPO = ['mpinto', 'msepulveda', 'lperez', 'mcanales', 'faraya', 'jpacheco', 'csepulveda',
-                 'rvargas', 'mrivera', 'cpoch', 'crivera'];
+                 'rvargas', 'mrivera', 'cpoch', 'crivera', 'cpacheco'];
 window.PM_CONFIG = {
   LOG_URL: 'https://script.google.com/macros/s/AKfycbx-v6nDDB2YLNszxh3qg5eWJcxtKrBTlzKK1f91OQwV1NKAm6zKBQ6J_fBJvL9jrEA_/exec', /*__PM_LOG_URL__*/
   // Armador de Pautas (etapa 2): backend Apps Script propio (ver _setup/Code_pautas.gs)
