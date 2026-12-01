@@ -26,7 +26,8 @@ window.PM_CONFIG = {
   BITACORA_URL: '', /*__PM_BITACORA_URL__*/
   // usuarios con rol asignador (pueden ASIGNAR pautas AS a recintos desde la
   // plataforma de Autorización Sanitaria del HUB-PM; el resto solo consulta)
-  ASIGNADORES: ['mpinto', 'mcanales', 'csepulveda'],
+  // cpoch (Costanza Poch) se suma el 01-12-2026 por pedido de Matías
+  ASIGNADORES: ['mpinto', 'mcanales', 'csepulveda', 'cpoch'],
   // Autoguardado de Navegación: backend Apps Script propio (ver _setup/Code_nav.gs).
   // Guarda el estado en un JSON de Drive — el trabajo deja de vivir solo en el
   // navegador de quien edita. Vacío = sin autoguardado (todo sigue funcionando).
